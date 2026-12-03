@@ -17,9 +17,40 @@ Bu not yalnızca ekibin bilmesi gerekenleri özetler. Grafikler ve ayrıntılı 
 |---|---|
 | `source_cleaning.py` | Veriyi ham CSV'lerden hazırlayan ve kaynak işaretlerini temizleyen kod. Yeni bir haberi tahmin etmeden önce de **mutlaka** bu temizlik uygulanmalı. |
 | `README.md` | Bu not |
-| `isot_processed.csv` | Modellemeye hazır veri (38.627 haber). **GitHub'da yoktur** (193 MB, GitHub'ın 100 MB sınırını aşıyor). Aşağıdaki adımlarla herkes kendi bilgisayarında birebir aynısını üretir. |
+| `isot_processed.csv` | Modellemeye hazır veri (38.627 haber). **GitHub'da yoktur** (193 MB, GitHub'ın 100 MB sınırını aşıyor). Ekip Drive klasöründen indirilebilir veya ham veriden birebir aynısı üretilebilir (Bölüm 2). |
 
 ## 2. Veriyi edinme
+
+### Yol A (önerilen): Ekip Drive klasöründen indirin
+
+`Fake.csv`, `True.csv` ve hazır `isot_processed.csv` dosyaları ekibin Google Drive klasöründe. **Klasörün linkini ekip grubundan alın** (link bu depoda paylaşılmıyor).
+
+- **Kendi bilgisayarınızda:** `isot_processed.csv` dosyasını indirip doğrudan okuyun:
+
+  ```python
+  import pandas as pd
+  df = pd.read_csv("isot_processed.csv", keep_default_na=False)
+  train = df[df.split == "train"]
+  test  = df[df.split == "test"]
+  ```
+
+- **Google Colab'da:** Paylaşılan klasör kendi Drive'ınızda otomatik görünmez. Önce Drive'da klasöre sağ tıklayıp **"Drive'a kısayol ekle"** → **Drive'ım** seçin. Sonra Colab'da:
+
+  ```python
+  from google.colab import drive
+  drive.mount("/content/drive")
+
+  import pandas as pd
+  df = pd.read_csv("/content/drive/MyDrive/<klasör-adı>/isot_processed.csv", keep_default_na=False)
+  ```
+
+  `<klasör-adı>` yerine Drive'daki klasörün adını yazın.
+
+`keep_default_na=False` parametresi önemli. Verilmezse "NA" veya "null" gibi metinler boş değer (NaN) olarak okunabilir.
+
+### Yol B: Ham veriden kendiniz üretin
+
+Drive'a erişiminiz yoksa veya verinin nasıl üretildiğini görmek isterseniz:
 
 **Adım 1: Ham veriyi indirin.** Kaggle'dan ISOT veri setini indirin: <https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset>. Zip'ten çıkan `Fake.csv` ve `True.csv` dosyalarını proje klasörüne (bu klasörün bir üstüne) koyun. Bu dosyalar da boyutları nedeniyle GitHub'a konmaz.
 
