@@ -1,6 +1,6 @@
-# ISOT Fake News: Model Ekibine Devir Notu
+# ISOT Fake News: Model Geliştirme Aşaması İçin Devir Notu
 
-Bu klasör, veri analizi aşamasının çıktısıdır. Amacı, NLP ve model geliştirme ekibinin veriyi yeniden hazırlamadan doğrudan modellemeye geçebilmesidir.
+Bu klasör, veri analizi aşamasının çıktısıdır. Amacı, model geliştirme aşamasında verinin yeniden hazırlanmasına gerek kalmadan doğrudan modellemeye geçilebilmesidir.
 
 Projedeki notebook'lar:
 
@@ -9,7 +9,7 @@ Projedeki notebook'lar:
 | `../ISOT_Fake_News_Analysis.ipynb` | **Veri analizi:** veri setinin indirilmesi, keşifsel veri analizi (satır sayıları, boş/tekrar kayıtlar, sınıf, `subject` ve tarih dağılımları) ve kaynak/ajans ipucu taraması |
 | `../ISOT_Fake_News_Full_Models.ipynb` | Yukarıdakilere ek olarak kaynak temizliği, referans model denemeleri (Bölüm 5'teki çıta) ve bu klasördeki çıktıların üretilmesi (Bölüm 14) |
 
-Bu not yalnızca ekibin bilmesi gerekenleri özetler. Grafikler ve ayrıntılı tablolar notebook'lardadır.
+Bu not, model geliştirme aşamasında bilinmesi gerekenleri özetler. Grafikler ve ayrıntılı tablolar notebook'lardadır.
 
 ## 1. Klasördeki dosyalar
 
@@ -17,13 +17,13 @@ Bu not yalnızca ekibin bilmesi gerekenleri özetler. Grafikler ve ayrıntılı 
 |---|---|
 | `source_cleaning.py` | Veriyi ham CSV'lerden hazırlayan ve kaynak işaretlerini temizleyen kod. Yeni bir haberi tahmin etmeden önce de **mutlaka** bu temizlik uygulanmalı. |
 | `README.md` | Bu not |
-| `isot_processed.csv` | Modellemeye hazır veri (38.627 haber). **GitHub'da yoktur** (193 MB, GitHub'ın 100 MB sınırını aşıyor). Ekip Drive klasöründen indirilebilir veya ham veriden birebir aynısı üretilebilir (Bölüm 2). |
+| `isot_processed.csv` | Modellemeye hazır veri (38.627 haber). **GitHub'da yoktur** (193 MB, GitHub'ın 100 MB sınırını aşıyor). Paylaşılan Drive klasöründen indirilebilir veya ham veriden birebir aynısı üretilebilir (Bölüm 2). |
 
 ## 2. Veriyi edinme
 
-### Yol A (önerilen): Ekip Drive klasöründen indirin
+### Yol A (önerilen): Paylaşılan Drive klasöründen indirin
 
-`Fake.csv`, `True.csv` ve hazır `isot_processed.csv` dosyaları ekibin Google Drive klasöründe. **Klasörün linkini ekip grubundan alın** (link bu depoda paylaşılmıyor).
+`Fake.csv`, `True.csv` ve hazır `isot_processed.csv` dosyaları paylaşılan bir Google Drive klasöründedir. **Klasörün linki ayrıca iletilmiştir** (link bu depoda paylaşılmamaktadır).
 
 - **Kendi bilgisayarınızda:** `isot_processed.csv` dosyasını indirip doğrudan okuyun:
 

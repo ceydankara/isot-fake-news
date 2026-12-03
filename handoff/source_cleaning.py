@@ -1,7 +1,7 @@
 """ISOT Fake News: kaynak işareti temizleme ve veri hazırlama.
 
 Bu dosya ISOT_Fake_News_Full_Models.ipynb notebook'undaki (Bölüm 7) ön işleme
-kodunun birebir kopyasıdır. Model ekibi yeni bir haberi tahmin etmeden önce
+kodunun birebir kopyasıdır. Model geliştirme aşamasında yeni bir haberi tahmin etmeden önce
 aynı temizliği uygulamak için bu dosyayı kullanmalıdır.
 
 Kullanım:
