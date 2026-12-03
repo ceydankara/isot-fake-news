@@ -1,0 +1,11 @@
+# Veri dosyaları (boyutları GitHub sınırını aşıyor; README'deki adımlarla yeniden üretilir)
+*.csv
+*.zip
+
+# Python ara dosyaları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editör ayarları
+.vscode/
