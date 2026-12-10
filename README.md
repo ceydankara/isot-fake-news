@@ -8,6 +8,8 @@ ISOT Fake News Dataset üzerinde gerçek/sahte haber sınıflandırma projesi.
 | `ISOT_Fake_News_Full_Models.ipynb` | Kaynak temizliği, referans model denemeleri ve devir dosyalarının üretilmesi |
 | `handoff/` | Model geliştirme aşaması için devir paketi: veri hazırlama kodu ve bilinmesi gerekenler |
 | `ISOT_Naive_Bayes.ipynb` | Multinomial Naive Bayes: parametre seçimi, test sonuçları, en belirleyici sözcükler. Sonuçlar `artifacts_nb/` klasöründe. |
+| `lr_model.py` | Logistic Regression: C, class_weight, ngram ve min_df doğrulama kümesinde seçilir, test bir kez ölçülür. Çalıştırma: `python lr_model.py`. Sonuçlar `artifacts_lr/` klasöründe. |
+| `artifacts_lr/` | Logistic Regression sonuçları: `lr_results.json`, en belirleyici kelimeler, yanlış tahminler ve eğitilmiş modeller |
 
 **Başlamak için:** [`handoff/README.md`](handoff/README.md) dosyasını okuyun. Veri dosyaları depoda yoktur; paylaşılan Drive klasöründen veya Kaggle'dan nasıl alınacağı orada anlatılmaktadır.
 Handoff dosyasındaki yönergeleri izleyerek veriyi hazırladıktan sonra veri kümesini **%70 eğitim, %15 doğrulama ve %15 test** olarak böldüm. Hazır bölmeler `splits/` klasöründedir.
