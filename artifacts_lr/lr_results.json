@@ -1,0 +1,78 @@
+[
+  {
+    "model": "LogisticRegression",
+    "version": "clean",
+    "params": {
+      "C": 1000.0,
+      "class_weight": null,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2
+    },
+    "val": {
+      "accuracy": 0.9879185364169831,
+      "precision_fake": 0.9922660479505027,
+      "recall_fake": 0.9808868501529052,
+      "f1_fake": 0.9865436370626682,
+      "macro_f1": 0.9877910794145162
+    },
+    "test": {
+      "accuracy": 0.9865401207937877,
+      "precision_fake": 0.9937743190661479,
+      "recall_fake": 0.9762996941896025,
+      "f1_fake": 0.9849595063632858,
+      "macro_f1": 0.9863898093965087,
+      "roc_auc": 0.9988187003202399
+    },
+    "confusion_matrix_test": [
+      [
+        3163,
+        16
+      ],
+      [
+        62,
+        2554
+      ]
+    ]
+  },
+  {
+    "model": "LogisticRegression",
+    "version": "raw",
+    "params": {
+      "C": 1000.0,
+      "class_weight": "balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1
+    },
+    "val": {
+      "accuracy": 0.9951674145667933,
+      "precision_fake": 0.9976923076923077,
+      "recall_fake": 0.9915902140672783,
+      "f1_fake": 0.9946319018404908,
+      "macro_f1": 0.9951188385536415
+    },
+    "test": {
+      "accuracy": 0.9944779982743744,
+      "precision_fake": 0.9988416988416988,
+      "recall_fake": 0.988914373088685,
+      "f1_fake": 0.9938532462543219,
+      "macro_f1": 0.9944203574630006,
+      "roc_auc": 0.9997580644385508
+    },
+    "confusion_matrix_test": [
+      [
+        3176,
+        3
+      ],
+      [
+        29,
+        2587
+      ]
+    ]
+  }
+]
