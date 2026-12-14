@@ -10,6 +10,8 @@ ISOT Fake News Dataset üzerinde gerçek/sahte haber sınıflandırma projesi.
 | `ISOT_Naive_Bayes.ipynb` | Multinomial Naive Bayes: parametre seçimi, test sonuçları, en belirleyici sözcükler. Sonuçlar `artifacts_nb/` klasöründe. |
 | `lr_model.py` | Logistic Regression: C, class_weight, ngram ve min_df doğrulama kümesinde seçilir, test bir kez ölçülür. Çalıştırma: `python lr_model.py`. Sonuçlar `artifacts_lr/` klasöründe. |
 | `artifacts_lr/` | Logistic Regression sonuçları: `lr_results.json`, en belirleyici kelimeler, yanlış tahminler ve eğitilmiş modeller |
+| `svm_model.py` | Linear SVM (LinearSVC): C, ngram ve min_df doğrulama kümesinde seçilir, test bir kez ölçülür; ayrıca kaynak bağımlılığı testi yapılır. Çalıştırma: `python svm_model.py`. Sonuçlar `artifacts_svm/` klasöründe. |
+| `compare_models.py` | Üç modelin test sonuçlarını tek tabloda birleştirir (`comparison/karsilastirma.md`, `karsilastirma_tablosu.csv`); veri varsa McNemar testi ve üç model için kaynak bağımlılığı testi ekler. Çalıştırma: `python compare_models.py`. |
 
 **Başlamak için:** [`handoff/README.md`](handoff/README.md) dosyasını okuyun. Veri dosyaları depoda yoktur; paylaşılan Drive klasöründen veya Kaggle'dan nasıl alınacağı orada anlatılmaktadır.
 Handoff dosyasındaki yönergeleri izleyerek veriyi hazırladıktan sonra veri kümesini **%70 eğitim, %15 doğrulama ve %15 test** olarak böldüm. Hazır bölmeler `splits/` klasöründedir.
