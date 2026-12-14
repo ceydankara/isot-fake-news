@@ -1,0 +1,4 @@
+Sürüm,Model 1,Model 2,Yalnız Model 1 yanlış,Yalnız Model 2 yanlış,p-değeri,"Fark anlamlı mı (p<0,05)"
+clean,Multinomial Naive Bayes,Logistic Regression,202,28,1.0674623505369121e-33,Evet
+clean,Multinomial Naive Bayes,Linear SVM,207,30,1.0244073217472244e-33,Evet
+clean,Logistic Regression,Linear SVM,9,6,0.6072387695312499,Hayır

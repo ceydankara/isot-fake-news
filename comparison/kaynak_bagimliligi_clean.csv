@@ -1,0 +1,4 @@
+Model,Sürüm,Sahte bulma oranı (önce),Sahte bulma oranı (imza eklenince),Kararı değişen sahte haber
+Multinomial Naive Bayes,clean,0.9525993883792049,0.9506880733944955,5
+Logistic Regression,clean,0.9762996941896025,0.9629204892966361,35
+Linear SVM,clean,0.9766819571865444,0.9652140672782875,30
