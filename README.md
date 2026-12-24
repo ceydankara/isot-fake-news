@@ -38,3 +38,63 @@ Değerlendirme fonksiyonlarını test etmek için:
 ```bash
 python -m unittest evaluation.test_evaluation
 ```
+## Streamlit Kullanıcı Arayüzü
+
+Projenin kullanıcılar tarafından etkileşimli olarak
+deneyimlenebilmesi için Streamlit tabanlı bir web
+uygulaması geliştirilmiştir.
+
+| Dosya | İçerik |
+|---|---|
+| `app.py` | Haber analizi, model karşılaştırması ve performans görselleştirmelerini içeren Streamlit uygulaması. |
+| `requirements.txt` | Projenin çalışması için gerekli Python kütüphaneleri. |
+
+### Kurulum
+
+Gerekli Python kütüphanelerini yüklemek için:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Uygulamayı Çalıştırma
+
+Projenin ana klasöründe aşağıdaki komutu çalıştırın:
+
+```bash
+python -m streamlit run app.py
+```
+
+Uygulamaya tarayıcı üzerinden erişilebilir:
+
+http://localhost:8501
+
+### Arayüz Özellikleri
+
+- İngilizce haber başlığı ve içeriği girişi
+- Naive Bayes, Logistic Regression ve Linear SVM tahminleri
+- Üç modelin çoğunluk görüşüne göre ortak tahmin
+- Ham ve kaynak izleri temizlenmiş metinlerin karşılaştırılması
+- Model kararına katkıda bulunan terimlerin görselleştirilmesi
+- Model performans metriklerinin karşılaştırılması
+- Karmaşıklık matrislerinin görüntülenmesi
+- Örnek haber metinleriyle uygulamanın test edilmesi
+
+### Çalışma Mantığı
+
+Kullanıcının girdiği haber başlığı ve içeriği, eğitim
+aşamasındaki ön işleme yöntemlerine uygun olarak hazırlanır.
+Kayıtlı TF-IDF vektörleştiricileri ile sayısal özelliklere
+dönüştürülür ve önceden eğitilmiş üç model tarafından
+sınıflandırılır.
+
+Uygulamanın çalıştırılması sırasında modeller yeniden
+eğitilmez. Depoda bulunan eğitilmiş model dosyaları kullanılır.
+
+### Sınırlılıklar
+
+Uygulama İngilizce haber metinleri için geliştirilmiştir.
+Model tahminleri eğitim verisinde öğrenilen metinsel
+örüntülere dayanır. Sistem internet üzerinden bağımsız
+doğruluk araştırması yapmaz ve tahminler haberin doğruluğunu
+kesin olarak kanıtlamaz.
